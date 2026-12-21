@@ -6,7 +6,7 @@
 
 This project analyses airline operational data to understand flight delays, cancellations, airline performance and airport activity.
 
-The goal is to identify operational patterns and generate meaningful insights using SQL.
+The goal is to identify operational patterns and generate meaningful business insights using SQL.
 
 ## 📂 Dataset
 
@@ -26,6 +26,7 @@ The combined dataset is available in the `dataset` folder.
 - MySQL Workbench
 - SQL
 - GitHub
+- GitHub Desktop
 
 ## 🔍 Project Workflow
 
@@ -54,21 +55,24 @@ Airline-Operations-Flight-Delay-Intelligence/
 ├── dataset/
 │   └── all_flights_combined.csv
 │
-├── SQL_Quries/
+├── SQL_Queries/
 │   ├── Queries-1.sql
 │   ├── Queries-2.sql
 │   └── Queries-3.sql
+│
+├── screenshots/
+│   └── SQL analysis screenshots
 │
 └── README.md
 ```
 
 ## 📸 SQL Analysis Screenshots
 
-Screenshots of SQL queries and their corresponding results are available in the `screenshots` folder.
+Screenshots of SQL queries and their corresponding result sets are available in the `screenshots` folder.
 
 ## 🎯 Project Objective
 
-To strengthen SQL skills through a practical airline operations analysis project and demonstrate the use of data cleaning, aggregation, filtering, subqueries and analytical queries to derive business insights.
+To strengthen SQL skills through a practical airline operations analysis project and demonstrate the use of data cleaning, aggregation, filtering, subqueries and analytical queries to derive meaningful business insights.
 
 ## 👨‍💻 Author
 
