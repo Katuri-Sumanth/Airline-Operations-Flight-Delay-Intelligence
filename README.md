@@ -62,6 +62,10 @@ Airline-Operations-Flight-Delay-Intelligence/
 └── README.md
 ```
 
+## 📸 SQL Analysis Screenshots
+
+Screenshots of SQL queries and their corresponding results are available in the `screenshots` folder.
+
 ## 🎯 Project Objective
 
 To strengthen SQL skills through a practical airline operations analysis project and demonstrate the use of data cleaning, aggregation, filtering, subqueries and analytical queries to derive business insights.
